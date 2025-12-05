@@ -98,4 +98,4 @@ Source Code and Issues: https://github.com/bdarwish/speechcapture/
 ## Acknowledgments
 Dependencies:
 - [PyAudio](https://pypi.org/project/PyAudio/)
-- [NumPy](https://pypi.org/project/numpy/)
+- [NumPy](https://pypi.org/project/numpy/) (not required)
